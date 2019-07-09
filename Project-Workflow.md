@@ -6,7 +6,6 @@
 * 18/07/19 - Presentation dry run    
 * 19/07/19 - Demo day                
 
----------
 ## Daily Schedule
 
 9:30AM Stand-up
@@ -14,14 +13,12 @@
 4:30PM Catch-up
 Code review and merge
 
----------
 ## Sprint Schedule (2-days)
 
-Sprint planning
-Sprint retro
-Knowledge sharing
+**Sprint planning**
+**Sprint retro**
+**Knowledge sharing**
 
----------
 ## Coding Process
 
 1. Pair programming
