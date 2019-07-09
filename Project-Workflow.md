@@ -8,16 +8,21 @@
 
 ## Daily Schedule
 
-9:30AM Stand-up
-1:30PM Check-in
-4:30PM Catch-up
-Code review and merge
+* 9:30AM Stand-up
+
+* 1:30PM Check-in
+
+* 4:30PM Catch-up
+
+* Code review and merge
 
 ## Sprint Schedule (2-days)
 
-**Sprint planning**
-**Sprint retro**
-**Knowledge sharing**
+* Sprint planning
+
+* Sprint retro
+
+* Knowledge sharing
 
 ## Coding Process
 
