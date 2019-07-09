@@ -27,10 +27,9 @@ Knowledge sharing
 1. Pair programming
 2. Move ticket (Kanban Trello board) to 'in process'
 3. Create branch for new application feature 
-4. Test Driven Development(TDD) programming using Red - Green - Refactor process
-5. Once ticket is complete, create Git Pull Request 
-6. Perform code review process with reviewer(s)
-7. Once complete:
-* Merge branch to master
+4. Test Driven Development(TDD) programming using Red-Green-Refactor process
+5. Once ticket is complete, create Git Pull Request and perform code review process with reviewer(s)
+6. Once code review is satisfactorily complete
+* Close Pull Request and merge branch to master
 * Check TravisCI validation is complete and App is auto-deployed to Heroku
 * Move ticket (Kanban Trello board) to 'deployed'
