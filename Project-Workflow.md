@@ -33,5 +33,8 @@
 5. Once ticket is complete, create Git Pull Request and perform code review process with reviewer(s)
 6. Once code review is satisfactorily complete
 * Close Pull Request and merge branch to master
-* Check TravisCI validation is complete and App is auto-deployed to Heroku
+
 * Move ticket (Kanban Trello board) to 'deployed'
+
+* Check TravisCI validation is complete and Application is auto-deployed to Heroku
+
