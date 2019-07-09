@@ -8,9 +8,9 @@
 * Presentation dry run:    18/07/19
 * Presentation demo day:   19/07/19
 
-# Daily Schedule
+## Daily Schedule
 
-# Sprint Schedule (2-days)
+## Sprint Schedule (2-days)
 
-# Coding Process
+## Coding Process
 
