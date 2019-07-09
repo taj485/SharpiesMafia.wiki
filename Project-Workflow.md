@@ -1,4 +1,4 @@
-## Project Schedule and Key Dates
+## Project Schedule
 
 * 08/07/19 - Project start date              
 * 10/07/19 - MVP Deadline            
