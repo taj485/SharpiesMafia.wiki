@@ -6,9 +6,31 @@
 * 18/07/19 - Presentation dry run    
 * 19/07/19 - Demo day                
 
+---------
 ## Daily Schedule
 
+9:30AM Stand-up
+1:30PM Check-in
+4:30PM Catch-up
+Code review and merge
+
+---------
 ## Sprint Schedule (2-days)
 
+Sprint planning
+Sprint retro
+Knowledge sharing
+
+---------
 ## Coding Process
 
+1. Pair programming
+2. Move ticket (Kanban Trello board) to 'in process'
+3. Create branch for new application feature 
+4. Test Driven Development(TDD) programming using Red - Green - Refactor process
+5. Once ticket is complete, create Git Pull Request 
+6. Perform code review process with reviewer(s)
+7. Once complete:
+* Merge branch to master
+* Check TravisCI validation is complete and App is auto-deployed to Heroku
+* Move ticket (Kanban Trello board) to 'deployed'
